@@ -1,0 +1,76 @@
+1
+00:00:12,830 --> 00:00:21,100
+VocaLens: [speaks its answer aloud]
+
+2
+00:00:23,733 --> 00:00:26,063
+Signed: WAIT
+
+3
+00:00:26,063 --> 00:00:33,033
+Signed: WAIT
+VocaLens: “Wait”
+
+4
+00:00:33,133 --> 00:00:39,133
+Signed: HELP
+
+5
+00:00:39,133 --> 00:00:42,033
+Signed: HELP
+On screen: “Help”
+
+6
+00:00:42,133 --> 00:00:49,533
+Signed: YES
+
+7
+00:00:49,533 --> 00:00:51,682
+Signed: YES
+On screen: “Yes”
+
+8
+00:00:51,782 --> 00:00:58,282
+Signed: NO
+
+9
+00:00:58,282 --> 00:01:00,796
+Signed: NO
+On screen: “No”
+
+10
+00:01:00,896 --> 00:01:05,746
+Signed: STOP
+
+11
+00:01:05,746 --> 00:01:11,074
+Signed: STOP
+VocaLens: “Stop”
+
+12
+00:01:11,174 --> 00:01:16,594
+Signed: AGAIN
+
+13
+00:01:16,594 --> 00:01:22,141
+Signed: AGAIN
+VocaLens: “Again”
+
+14
+00:01:22,241 --> 00:01:25,421
+Signed: THANK YOU
+
+15
+00:01:25,421 --> 00:01:29,885
+Signed: THANK YOU
+VocaLens: “Thank you”
+
+16
+00:01:29,985 --> 00:01:34,475
+Signed: PLEASE
+
+17
+00:01:34,475 --> 00:01:38,210
+Signed: PLEASE
+VocaLens: “Please”
+

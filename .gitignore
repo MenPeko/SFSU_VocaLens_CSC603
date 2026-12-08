@@ -63,3 +63,14 @@ models/sign/**
 !models/sign/**/README.md
 # Held-out signer lists, filtered ASL Citizen manifests. See docs/SIGN_EVAL_PLAN.md.
 data/sign-eval/
+
+# Local working files and course material (not for the public repo)
+/Slides/
+notes/course-mapping.md
+course-mapping-agent.md
+demo-video-agent.md
+publish-prep-agent.md
+demo/edit-plan.md
+demo/contact-sheet.jpg
+scripts/.claude/
+*.pid

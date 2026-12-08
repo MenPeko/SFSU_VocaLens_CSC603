@@ -1,18 +1,19 @@
 # VocaLens Privacy Policy
 
 **Effective Date:** April 8, 2026
-**Last Updated:** November 17, 2026
+**Last Updated:** December 8, 2026
 
 VocaLens ("we," "our," or "us") operates the VocaLens application
-("App") on the MentraOS platform. This Privacy Policy explains how we collect, use,
+("App") in the browser on your laptop. This Privacy Policy explains how we collect, use,
 and protect your information when you use our App.
 
 ## 1. Information We Collect
 
 ### Data Processed During Use
-- **Photos:** Images captured through your smart glasses when you press the capture button
+- **Photos:** Images captured from the laptop camera through the browser
+- **Spoken Questions:** Audio sent for transcription
 - **Extracted Text:** Text recognized from captured images via optical character recognition (OCR)
-- **Translations:** Translated versions of extracted text
+- **Translations and Answers:** Translated text and spoken answers
 - **Language Preference:** Your selected target translation language
 
 ### Data We Do NOT Collect
@@ -23,53 +24,53 @@ and protect your information when you use our App.
 
 ## 2. How We Use Your Information
 
-Your data is used solely to provide the translation service:
-- Photos are sent to the Google Gemini API for text extraction and translation
-- Translations are displayed on your device in real time
+Your data is used solely to provide the app:
+- Photos, questions, and text are sent to the Google Gemini API for text extraction, translation, visual answers, and the sign fallback
+- Spoken questions are sent to the OpenAI Whisper API for transcription, unless that service is unavailable and a local transcriber is used instead
+- Answers are spoken in the browser
 - Your language preference is stored in memory to persist during your session
 
 ## 3. Data Retention
 
-- **Photos:** Not stored. Photos are sent directly to Google Gemini API for processing and are not saved on our servers.
-- **Extracted Text and Translations:** Held in temporary memory only. All data is cleared when the application restarts or the session ends.
+- **Photos:** Held in memory only. Photos stay in memory for the active question and are cleared when you take a new photo, the session goes idle, or the app restarts. They are not written to disk.
+- **Extracted Text and Translations:** Held in temporary memory only. That copy is cleared when the application restarts or the session ends.
 - **Language Preference:** Stored in memory during your active session only. Not persisted to disk.
-
-No user data is written to a database or permanent storage by VocaLens.
+- **Timing log:** A local timing log stores the question, the answer, and stage timestamps only. It does not store the photo or the recording.
 
 ## 4. Third-Party Services
 
-We use the following third-party service to process your data:
+We use the following third-party services to process your data:
 
 **Google Gemini API**
-- Purpose: Optical character recognition (OCR) and language translation
-- Data sent: Captured photos and extracted text
+- Purpose: Text extraction, translation, visual answers, and the sign fallback
+- Data sent: Captured photos, questions, and extracted text
 - Google's privacy policy: https://policies.google.com/privacy
 - Google's Generative AI terms: https://ai.google.dev/terms
 
-**MentraOS Platform**
-- Purpose: Device connectivity, session management, and app delivery
-- MentraOS manages the connection between your smart glasses and this App
-- Refer to MentraOS's privacy policy for details on platform-level data handling
+**OpenAI Whisper API**
+- Purpose: Transcription of spoken questions
+- Data sent: Spoken questions, unless that service is unavailable and a local transcriber is used instead
+- Google's and OpenAI's privacy policies apply to data processed by their services
 
 ## 5. Data Sharing
 
 We do not sell, trade, or rent your personal information to third parties.
-Your data is shared only with Google Gemini API as described above, solely
-for the purpose of providing the translation service.
+Questions and photos are shared with Google Gemini to produce an answer, and spoken
+questions are shared with OpenAI Whisper for transcription when that service is available.
 
 ## 6. Data Security
 
 We implement reasonable measures to protect your data:
 - All API communications use HTTPS encryption
-- No user data is persisted to disk or databases
+- Photos are held in memory and are not written to disk
+- A local timing log stores the question, the answer, and stage timestamps only. It does not store the photo or the recording
 - Session data is held in memory and cleared on termination
-- Photos are processed and immediately discarded
 
 ## 7. Your Rights Under California Law (CCPA/CPRA)
 
 As a California resident, you have the right to:
 - **Know** what personal information is collected and how it is used
-- **Delete** your personal information (note: VocaLens does not persist data beyond your session)
+- **Delete** your personal information (note: photos are not written to disk; a local timing log stores the question, the answer, and stage timestamps only)
 - **Opt-out** of the sale of personal information (VocaLens does not sell your data)
 - **Non-discrimination** for exercising your privacy rights
 

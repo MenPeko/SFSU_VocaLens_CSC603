@@ -1,0 +1,1 @@
+These documents describe the earlier version of VocaLens that ran on Mentra Live smart glasses with two servers. They are kept for history and do not describe the current app. Start from the main README.
